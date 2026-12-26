@@ -1,0 +1,31 @@
+name: Daily screener update
+on:
+  schedule:
+    # Mon-Fri 19:15 IST = 13:45 UTC (after market close, bhavcopy ready)
+    - cron: "45 13 * * 1-5"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache bhavcopy downloads
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: bhavcopy-${{ github.run_id }}
+          restore-keys: bhavcopy-
+      - run: pip install -r requirements.txt
+      - run: python update_data.py
+      - name: Commit fresh data
+        run: |
+          git config user.name "bullopedia-bot"
+          git config user.email "actions@github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "data: $(date -u +%F) screener update"
+          git push

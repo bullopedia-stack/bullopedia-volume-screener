@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bullopedia Volume Screener — Lowest Volume + Tightest Candle</title>
+<meta name="description" content="After-market study screener: lowest volume + tightest candle over 5/10/20 trading days, total NSE listed stocks. Education only.">
+<link rel="icon" href="assets/logo.jpg">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#050505;color:#f5f0e8;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:hidden}
+.ambient{position:fixed;inset:-20%;background:radial-gradient(600px 400px at 20% 10%,rgba(255,122,0,.20),transparent 60%),radial-gradient(700px 500px at 85% 90%,rgba(255,60,0,.14),transparent 60%);animation:drift 18s ease-in-out infinite alternate;pointer-events:none;z-index:0}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.06)}}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,140,0,.16),transparent 65%);pointer-events:none;transform:translate(-50%,-50%);z-index:1}
+#ring{position:fixed;width:38px;height:38px;border:1.5px solid rgba(255,150,30,.75);border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);z-index:50;display:grid;place-items:center}
+#ring img{width:20px;height:20px;border-radius:50%;opacity:.9}
+@media(pointer:coarse){#glow,#ring{display:none}}
+.wrap{position:relative;z-index:2;max-width:1180px;margin:auto;padding:22px 18px 60px}
+header{position:sticky;top:12px;z-index:20;display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:20px;background:rgba(18,14,10,.72);backdrop-filter:blur(16px);border:1px solid rgba(255,150,50,.25);box-shadow:0 18px 50px rgba(0,0,0,.55)}
+.coin{width:52px;height:52px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,140,0,.55),0 0 26px rgba(255,120,0,.45);animation:breathe 3.2s ease-in-out infinite}
+@keyframes breathe{50%{box-shadow:0 0 0 2px rgba(255,160,40,.9),0 0 42px rgba(255,120,0,.75)}}
+h1{font-size:clamp(19px,3.4vw,29px)}h1 b{color:#ff8a00}
+.sub{color:#cbb99f;font-size:13px;margin-top:2px}
+.hero{position:relative;margin:34px 0 8px;padding:34px 26px;border-radius:28px;background:linear-gradient(145deg,rgba(34,22,12,.88),rgba(10,8,6,.92));border:1px solid rgba(255,150,50,.28);overflow:hidden}
+.hero .wm{position:absolute;right:-40px;top:-60px;width:340px;opacity:.10;animation:drift 14s ease-in-out infinite alternate}
+.hero h2{font-size:clamp(27px,5vw,46px);line-height:1.08;max-width:760px}.hero h2 span{color:#ff8a00}
+.hero p{color:#d8c6a8;margin-top:12px;max-width:700px;line-height:1.55}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.stat{background:rgba(255,255,255,.045);border:1px solid rgba(255,160,70,.22);border-radius:18px;padding:14px 18px;min-width:150px}
+.stat .n{font-size:30px;font-weight:800;color:#ffb347}.stat .l{font-size:12px;color:#cbb99f;text-transform:uppercase;letter-spacing:1px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 6px}
+.tab{display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid rgba(255,160,70,.35);background:rgba(20,15,10,.8);color:#f5f0e8;font-weight:700;cursor:pointer;transition:.25s}
+.tab img{width:20px;height:20px;border-radius:50%}.tab:hover{transform:translateY(-2px);border-color:#ff8a00}
+.tab.on{background:linear-gradient(90deg,#ff7a00,#ff3d00);color:#fff;box-shadow:0 10px 30px rgba(255,90,0,.4)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+input,select,button.act{background:rgba(20,15,10,.85);color:#f5f0e8;border:1px solid rgba(255,160,70,.3);border-radius:14px;padding:12px 16px;font-size:15px}
+button.act{cursor:pointer;font-weight:700}button.act:hover{border-color:#ff8a00}
+.funnel{color:#cbb99f;font-size:13px;margin:8px 2px 18px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{position:relative;border-radius:22px;padding:20px;background:linear-gradient(160deg,rgba(30,21,13,.92),rgba(12,9,7,.95));border:1px solid rgba(255,160,70,.20);overflow:hidden;transition:transform .25s,border-color .25s;animation:rise .6s both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(255,140,0,.20),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::before{opacity:1}.card:hover{border-color:rgba(255,150,50,.65)}
+.card .wm2{position:absolute;right:-18px;bottom:-18px;width:110px;opacity:.06;pointer-events:none}
+.sym{font-size:23px;font-weight:900;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sym img{width:26px;height:26px;border-radius:50%}
+.badge{font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;background:rgba(255,138,0,.16);color:#ffb347;border:1px solid rgba(255,150,50,.4)}
+.badge.qib{background:linear-gradient(90deg,#ff7a00,#ff3d00);color:#fff}
+.rows{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:9px 14px;font-size:14px}
+.rows div span{display:block;color:#bfae93;font-size:11px;text-transform:uppercase;letter-spacing:.8px}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.08);margin-top:16px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff3d00,#ffb347);border-radius:99px}
+.barlab{font-size:12px;color:#cbb99f;margin-top:6px}
+h3.sec{margin:30px 0 14px;font-size:21px}h3.sec span{color:#ff8a00}
+.empty{text-align:center;padding:50px 20px;color:#cbb99f}.empty img{width:84px;border-radius:50%;animation:breathe 3s infinite;margin-bottom:14px}
+footer{margin-top:56px;text-align:center;color:#a99578;font-size:13px;line-height:1.7}
+footer img{width:120px;border-radius:18px;margin-bottom:12px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="ambient"></div><div id="glow"></div><div id="ring"><img src="assets/logo.jpg" alt=""></div>
+<div class="wrap">
+<header><img class="coin" src="assets/logo.jpg" alt="Bullopedia logo">
+<div><h1>BULLO<b>PEDIA</b> Volume Screener</h1><div class="sub">Lowest volume + tightest candle · after-market study radar</div></div></header>
+<section class="hero"><img class="wm" src="assets/logo.jpg" alt="">
+<h2>Volume sookha, candle tight — <span>radar par rakho.</span></h2>
+<p>Total NSE listed stocks scanned. Exact = today volume window me sabse lowest <b>aur</b> candle sabse tight. Non-IPO above 50 + 200 EMA. Lower/upper circuit aur Rs 10 lakh se kam turnover wale bahar.</p>
+<div class="stats">
+<div class="stat"><div class="n" id="totalListed">—</div><div class="l">Total listed scanned</div></div>
+<div class="stat"><div class="n" id="exactN">—</div><div class="l">Exact matches</div></div>
+<div class="stat"><div class="n" id="nearN">—</div><div class="l">Near miss</div></div>
+<div class="stat"><div class="n" id="dayN" style="font-size:20px;padding-top:7px">—</div><div class="l">Trading day</div></div>
+</div></section>
+<div class="tabs" id="tabs"></div>
+<div class="controls">
+<input id="q" type="search" placeholder="Search symbol…" style="flex:1;min-width:180px">
+<select id="cat"><option value="">All categories</option><option>Large Cap</option><option>Mid Cap</option><option>Small Cap</option><option>IPO</option></select>
+<select id="sort"><option value="dry">Driest volume first</option><option value="qib">Highest QIB first</option><option value="turn">Highest turnover</option></select>
+<button class="act" id="copyBtn">Copy list</button><button class="act" id="csvBtn">CSV</button>
+</div>
+<div class="funnel" id="funnel"></div>
+<h3 class="sec">Exact <span>matches</span></h3><div class="grid" id="exact"></div>
+<h3 class="sec">Near <span>miss</span></h3><div class="grid" id="near"></div>
+<footer><img src="assets/logo.jpg" alt="Bullopedia"><br>
+<b>BULLOPEDIA</b> · Turn the market in your favor<br>
+Education/study only. Not a buy/sell signal. Not SEBI-registered.<br>
+Data: NSE official bhavcopy · Updated after market close on trading days.</footer>
+</div>
+<script>
+let DATA=null,cur='20d';
+const $=id=>document.getElementById(id);
+const fmt=n=>n==null?'—':Number(n).toLocaleString('en-IN');
+function card(r,i){
+ const qib=r.qib_x!=null?`<span class="badge ${r.qib_x>50?'qib':''}">QIB ${r.qib_x}x</span>`:(r.category==='IPO'?`<span class="badge">QIB N/A</span>`:'');
+ const pct=Math.max(4,Math.min(100,r.vol_vs_avg_pct??50));
+ return `<article class="card" style="animation-delay:${i*45}ms">
+ <img class="wm2" src="assets/logo.jpg" alt="">
+ <div class="sym"><img src="assets/logo.jpg" alt="">${r.symbol} ${qib}</div>
+ <div style="margin-top:8px"><span class="badge">${r.category}${r.sme?' · SME':''}</span>
+ <span class="badge">Vol rank ${r.vol_rank}${r.range_rank?' · Candle rank '+r.range_rank:''}</span></div>
+ <div class="rows">
+ <div><span>Close</span>Rs ${fmt(r.close)} (${r.change_pct>0?'+':''}${r.change_pct??'—'}%)</div>
+ <div><span>Volume today</span>${fmt(r.volume)}</div>
+ <div><span>Candle range</span>${r.range_pct??'—'}%</div>
+ <div><span>Turnover today</span>Rs ${fmt(r.turnover_lakh)} lakh</div>
+ ${r.ema50?`<div><span>50 EMA</span>Rs ${fmt(r.ema50)}</div><div><span>200 EMA</span>Rs ${fmt(r.ema200)}</div>`:''}
+ ${r.listed?`<div><span>Listed</span>${r.listed}</div>`:''}
+ ${r.trading_days?`<div><span>Trading days</span>${r.trading_days}</div><div><span>Prev lowest vol</span>${fmt(r.prev_lowest_volume)} · ${r.prev_lowest_date}</div>`:''}
+ </div>
+ <div class="bar"><i style="width:${pct}%"></i></div>
+ <div class="barlab">Volume = ${r.vol_vs_avg_pct}% of average — jitna kam, utna dry</div></article>`;
+}
+function filtered(list){
+ const q=$('q').value.trim().toUpperCase(),c=$('cat').value,s=$('sort').value;
+ let a=list.filter(r=>(!q||r.symbol.includes(q))&&(!c||r.category===c));
+ if(s==='qib')a.sort((x,y)=>(y.qib_x||0)-(x.qib_x||0));
+ else if(s==='turn')a.sort((x,y)=>y.turnover_lakh-x.turnover_lakh);
+ else a.sort((x,y)=>(x.vol_vs_avg_pct??999)-(y.vol_vs_avg_pct??999));
+ return a;
+}
+function render(){
+ const sc=DATA.screeners[cur];
+ $('exactN').textContent=sc.exact_count;$('nearN').textContent=sc.near_miss_count;
+ const rem=sc.removed||{};
+ $('funnel').textContent=`Removed by safety filters — turnover below Rs 10 lakh: ${rem.turnover||0} · lower circuit: ${rem.lower_circuit||0} · upper circuit: ${rem.upper_circuit||0}${rem.ema!=null?' · below EMA: '+rem.ema:''}`;
+ const ex=filtered(sc.exact),ne=filtered(sc.near_miss);
+ $('exact').innerHTML=ex.length?ex.map(card).join(''):`<div class="empty"><img src="assets/logo.jpg"><br>No stocks here.</div>`;
+ $('near').innerHTML=ne.length?ne.map(card).join(''):`<div class="empty"><img src="assets/logo.jpg"><br>No near misses.</div>`;
+ document.querySelectorAll('.card').forEach(el=>{
+  el.addEventListener('pointermove',e=>{const b=el.getBoundingClientRect();
+   el.style.setProperty('--mx',((e.clientX-b.left)/b.width*100)+'%');
+   el.style.setProperty('--my',((e.clientY-b.top)/b.height*100)+'%');
+   el.style.transform=`perspective(900px) rotateX(${((e.clientY-b.top)/b.height-.5)*-5}deg) rotateY(${((e.clientX-b.left)/b.width-.5)*5}deg) translateY(-3px)`;});
+  el.addEventListener('pointerleave',()=>el.style.transform='');
+ });
+}
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;
+ $('totalListed').textContent=fmt(d.total_listed);$('dayN').textContent=d.latest_trading_day;
+ const order=[['5d','5 Days'],['10d','10 Days'],['20d','20 Days'],['ipo_history','IPO History — Lowest Ever']];
+ $('tabs').innerHTML=order.filter(([k])=>d.screeners[k]).map(([k,l])=>
+  `<button class="tab ${k===cur?'on':''}" data-k="${k}"><img src="assets/logo.jpg">${l} · ${d.screeners[k].exact_count}</button>`).join('');
+ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{cur=t.dataset.k;
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));render();});
+ ['q','cat','sort'].forEach(id=>$(id).addEventListener('input',render));
+ $('copyBtn').onclick=()=>{const sc=DATA.screeners[cur];
+  navigator.clipboard.writeText(filtered(sc.exact).map(r=>`${r.symbol} Rs${r.close} vol ${r.volume} (${r.vol_vs_avg_pct}% avg)${r.qib_x?' QIB '+r.qib_x+'x':''}`).join('\n'));
+  $('copyBtn').textContent='Copied ✓';setTimeout(()=>$('copyBtn').textContent='Copy list',1600);};
+ $('csvBtn').onclick=()=>{const sc=DATA.screeners[cur];
+  const rows=[['symbol','close','change_pct','volume','vol_vs_avg_pct','range_pct','turnover_lakh','category','qib_x'],
+   ...filtered(sc.exact).map(r=>[r.symbol,r.close,r.change_pct,r.volume,r.vol_vs_avg_pct,r.range_pct,r.turnover_lakh,r.category,r.qib_x??''])];
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.map(r=>r.join(',')).join('\n')],{type:'text/csv'}));
+  a.download=`bullopedia-screener-${cur}-${DATA.latest_trading_day}.csv`;a.click();};
+ render();
+}).catch(()=>{$('funnel').textContent='Data load nahi hua — data.json check karo.';});
+let gx=innerWidth/2,gy=innerHeight/2,rx=gx,ry=gy;
+addEventListener('pointermove',e=>{gx=e.clientX;gy=e.clientY;
+ $('glow').style.left=gx+'px';$('glow').style.top=gy+'px';});
+(function loop(){rx+=(gx-rx)*.16;ry+=(gy-ry)*.16;
+ $('ring').style.left=rx+'px';$('ring').style.top=ry+'px';requestAnimationFrame(loop);})();
+</script></body></html>
