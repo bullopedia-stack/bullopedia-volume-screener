@@ -26,6 +26,6 @@ jobs:
         run: |
           git config user.name "bullopedia-bot"
           git config user.email "actions@github.com"
-          git add data.json
+          git add data.json enrich_cache.json
           git diff --cached --quiet || git commit -m "data: $(date -u +%F) screener update"
           git push
