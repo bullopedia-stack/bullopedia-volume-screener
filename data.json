@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:20:21.038448+00:00",
+ "generated_at": "2026-12-28T23:32:01.505380+00:00",
  "latest_trading_day": "2026-12-28",
  "data_source": "NSE official bhavcopy (sec_bhavdata_full)",
  "disclaimer": "Education/study only. Not a buy/sell signal. Not SEBI-registered.",
@@ -5266,8 +5266,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -5293,8 +5293,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Realty",
-    "daily_rsi": 44.55,
-    "monthly_rsi": 54.1,
+    "daily_rsi": 47.69,
+    "monthly_rsi": 54.62,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -5347,8 +5347,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5374,8 +5374,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5401,8 +5401,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -5435,8 +5435,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5490,8 +5490,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5517,7 +5517,7 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Chemicals",
-    "daily_rsi": 44.38,
+    "daily_rsi": 45.37,
     "monthly_rsi": null,
     "daily_reading": "Neutral",
     "monthly_reading": null
@@ -5551,8 +5551,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5585,8 +5585,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5646,8 +5646,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -5667,8 +5667,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Metal",
-    "daily_rsi": 33.23,
-    "monthly_rsi": 53.06,
+    "daily_rsi": 32.49,
+    "monthly_rsi": 52.89,
     "daily_reading": "Weak",
     "monthly_reading": "Neutral"
    }
@@ -5694,8 +5694,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -5749,8 +5749,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5783,8 +5783,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -5844,8 +5844,8 @@
    },
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -5871,8 +5871,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -5975,8 +5975,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -6002,8 +6002,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Metal",
-    "daily_rsi": 33.23,
-    "monthly_rsi": 53.06,
+    "daily_rsi": 32.49,
+    "monthly_rsi": 52.89,
     "daily_reading": "Weak",
     "monthly_reading": "Neutral"
    }
@@ -6070,8 +6070,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -6104,8 +6104,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -6131,10 +6131,10 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Financial Services",
-    "daily_rsi": 50.4,
-    "monthly_rsi": 59.79,
+    "daily_rsi": 52.44,
+    "monthly_rsi": 60.25,
     "daily_reading": "Neutral",
-    "monthly_reading": "Neutral"
+    "monthly_reading": "Strong"
    }
   },
   "CARLINDIA": {
@@ -6165,8 +6165,8 @@
    },
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -6233,8 +6233,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -6267,9 +6267,9 @@
    },
    "sector_rsi": {
     "index": "Nifty IT",
-    "daily_rsi": 39.78,
-    "monthly_rsi": 47.2,
-    "daily_reading": "Weak",
+    "daily_rsi": 42.6,
+    "monthly_rsi": 47.68,
+    "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
   },
@@ -6301,8 +6301,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -6337,8 +6337,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -6371,8 +6371,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -6425,8 +6425,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -6459,8 +6459,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Realty",
-    "daily_rsi": 44.55,
-    "monthly_rsi": 54.1,
+    "daily_rsi": 47.69,
+    "monthly_rsi": 54.62,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -6486,8 +6486,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -6513,8 +6513,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -6547,10 +6547,10 @@
    },
    "sector_rsi": {
     "index": "Nifty Financial Services",
-    "daily_rsi": 50.4,
-    "monthly_rsi": 59.79,
+    "daily_rsi": 52.44,
+    "monthly_rsi": 60.25,
     "daily_reading": "Neutral",
-    "monthly_reading": "Neutral"
+    "monthly_reading": "Strong"
    }
   },
   "EIMCOELECO": {
@@ -6574,8 +6574,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -6622,8 +6622,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -6656,9 +6656,9 @@
    },
    "sector_rsi": {
     "index": "Nifty Energy",
-    "daily_rsi": 38.8,
-    "monthly_rsi": 49.27,
-    "daily_reading": "Weak",
+    "daily_rsi": 42.32,
+    "monthly_rsi": 49.61,
+    "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
   },
@@ -6690,10 +6690,10 @@
    },
    "sector_rsi": {
     "index": "Nifty Financial Services",
-    "daily_rsi": 50.4,
-    "monthly_rsi": 59.79,
+    "daily_rsi": 52.44,
+    "monthly_rsi": 60.25,
     "daily_reading": "Neutral",
-    "monthly_reading": "Neutral"
+    "monthly_reading": "Strong"
    }
   },
   "FLUOROCHEM": {
@@ -6717,7 +6717,7 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Chemicals",
-    "daily_rsi": 44.38,
+    "daily_rsi": 45.37,
     "monthly_rsi": null,
     "daily_reading": "Neutral",
     "monthly_reading": null
@@ -6785,8 +6785,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -6874,8 +6874,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -6908,8 +6908,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -6944,7 +6944,7 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Chemicals",
-    "daily_rsi": 44.38,
+    "daily_rsi": 45.37,
     "monthly_rsi": null,
     "daily_reading": "Neutral",
     "monthly_reading": null
@@ -6978,8 +6978,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Metal",
-    "daily_rsi": 33.23,
-    "monthly_rsi": 53.06,
+    "daily_rsi": 32.49,
+    "monthly_rsi": 52.89,
     "daily_reading": "Weak",
     "monthly_reading": "Neutral"
    }
@@ -7012,8 +7012,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -7039,8 +7039,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -7066,8 +7066,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7100,8 +7100,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -7195,8 +7195,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -7256,8 +7256,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -7283,9 +7283,9 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Energy",
-    "daily_rsi": 38.8,
-    "monthly_rsi": 49.27,
-    "daily_reading": "Weak",
+    "daily_rsi": 42.32,
+    "monthly_rsi": 49.61,
+    "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
   },
@@ -7326,8 +7326,8 @@
    },
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7348,8 +7348,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7458,8 +7458,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -7501,8 +7501,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -7565,8 +7565,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Metal",
-    "daily_rsi": 33.23,
-    "monthly_rsi": 53.06,
+    "daily_rsi": 32.49,
+    "monthly_rsi": 52.89,
     "daily_reading": "Weak",
     "monthly_reading": "Neutral"
    }
@@ -7626,8 +7626,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7653,8 +7653,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -7680,8 +7680,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7723,8 +7723,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7759,8 +7759,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7793,8 +7793,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -7827,8 +7827,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -7899,8 +7899,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7960,8 +7960,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Realty",
-    "daily_rsi": 44.55,
-    "monthly_rsi": 54.1,
+    "daily_rsi": 47.69,
+    "monthly_rsi": 54.62,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -7994,8 +7994,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -8144,8 +8144,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8180,8 +8180,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -8223,8 +8223,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8273,8 +8273,8 @@
    },
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -8336,10 +8336,10 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Financial Services",
-    "daily_rsi": 50.4,
-    "monthly_rsi": 59.79,
+    "daily_rsi": 52.44,
+    "monthly_rsi": 60.25,
     "daily_reading": "Neutral",
-    "monthly_reading": "Neutral"
+    "monthly_reading": "Strong"
    }
   },
   "POLYMED": {
@@ -8363,8 +8363,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8415,8 +8415,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8506,8 +8506,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -8540,8 +8540,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -8567,8 +8567,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -8649,8 +8649,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -8692,8 +8692,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8726,8 +8726,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Metal",
-    "daily_rsi": 33.23,
-    "monthly_rsi": 53.06,
+    "daily_rsi": 32.49,
+    "monthly_rsi": 52.89,
     "daily_reading": "Weak",
     "monthly_reading": "Neutral"
    }
@@ -8762,8 +8762,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -8814,9 +8814,9 @@
    },
    "sector_rsi": {
     "index": "Nifty Energy",
-    "daily_rsi": 38.8,
-    "monthly_rsi": 49.27,
-    "daily_reading": "Weak",
+    "daily_rsi": 42.32,
+    "monthly_rsi": 49.61,
+    "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
   },
@@ -8878,8 +8878,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8912,8 +8912,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8964,8 +8964,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -8998,10 +8998,10 @@
    },
    "sector_rsi": {
     "index": "Nifty Financial Services",
-    "daily_rsi": 50.4,
-    "monthly_rsi": 59.79,
+    "daily_rsi": 52.44,
+    "monthly_rsi": 60.25,
     "daily_reading": "Neutral",
-    "monthly_reading": "Neutral"
+    "monthly_reading": "Strong"
    }
   },
   "SYNGENE": {
@@ -9034,7 +9034,7 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Chemicals",
-    "daily_rsi": 44.38,
+    "daily_rsi": 45.37,
     "monthly_rsi": null,
     "daily_reading": "Neutral",
     "monthly_reading": null
@@ -9070,8 +9070,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty FMCG",
-    "daily_rsi": 42.17,
-    "monthly_rsi": 44.79,
+    "daily_rsi": 43.73,
+    "monthly_rsi": 45.0,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -9167,8 +9167,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -9201,8 +9201,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
@@ -9235,8 +9235,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -9287,8 +9287,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -9358,8 +9358,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Realty",
-    "daily_rsi": 44.55,
-    "monthly_rsi": 54.1,
+    "daily_rsi": 47.69,
+    "monthly_rsi": 54.62,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -9392,8 +9392,8 @@
    },
    "sector_rsi": {
     "index": "Nifty Consumer Durables",
-    "daily_rsi": 41.83,
-    "monthly_rsi": 51.51,
+    "daily_rsi": 43.14,
+    "monthly_rsi": 51.68,
     "daily_reading": "Neutral",
     "monthly_reading": "Neutral"
    }
@@ -9419,8 +9419,8 @@
    "catalyst": null,
    "sector_rsi": {
     "index": "Nifty Pharma",
-    "daily_rsi": 70.62,
-    "monthly_rsi": 78.68,
+    "daily_rsi": 71.1,
+    "monthly_rsi": 78.76,
     "daily_reading": "Strong",
     "monthly_reading": "Strong"
    }
@@ -9462,8 +9462,8 @@
    },
    "sector_rsi": {
     "index": "Nifty India Defence / Capital Goods",
-    "daily_rsi": 59.55,
-    "monthly_rsi": 61.6,
+    "daily_rsi": 58.79,
+    "monthly_rsi": 61.54,
     "daily_reading": "Neutral",
     "monthly_reading": "Strong"
    }
