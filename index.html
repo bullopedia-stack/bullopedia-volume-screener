@@ -52,6 +52,30 @@ h3.sec{margin:30px 0 14px;font-size:21px}h3.sec span{color:#ff8a00}
 .empty{text-align:center;padding:50px 20px;color:#cbb99f}.empty img{width:84px;border-radius:50%;animation:breathe 3s infinite;margin-bottom:14px}
 footer{margin-top:56px;text-align:center;color:#a99578;font-size:13px;line-height:1.7}
 footer img{width:120px;border-radius:18px;margin-bottom:12px}
+
+.infoBtn{margin-top:16px;width:100%;display:flex;align-items:center;justify-content:center;gap:9px;padding:12px;border-radius:14px;border:1px solid rgba(255,150,50,.45);background:linear-gradient(90deg,rgba(255,122,0,.16),rgba(255,61,0,.10));color:#ffb347;font-weight:800;font-size:14px;cursor:pointer;transition:.25s}
+.infoBtn:hover{border-color:#ff8a00;color:#fff;box-shadow:0 8px 24px rgba(255,90,0,.35)}
+.infoBtn img{width:18px;height:18px;border-radius:50%}
+.infoBtn .chev{transition:transform .35s}
+.infoBtn.open .chev{transform:rotate(180deg)}
+.infoBox{max-height:0;overflow:hidden;transition:max-height .5s ease}
+.infoInner{margin-top:14px;padding:16px;border-radius:16px;background:rgba(0,0,0,.42);border:1px solid rgba(255,160,70,.25)}
+.infoInner h4{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#ffb347;margin:14px 0 8px}
+.infoInner h4:first-child{margin-top:0}
+.fiidii{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hold{background:rgba(255,255,255,.045);border:1px solid rgba(255,160,70,.18);border-radius:13px;padding:11px 12px;font-size:13px;line-height:1.5}
+.hold b{font-size:17px}
+.up{color:#3ddc84;font-weight:800}.down{color:#ff6b5e;font-weight:800}.flat{color:#cbb99f;font-weight:800}
+.cat{font-size:14px;line-height:1.55}
+.cat .meta{color:#bfae93;font-size:12px;margin-top:6px}
+.tag{display:inline-block;font-size:11px;font-weight:900;padding:3px 9px;border-radius:999px;margin-left:7px;vertical-align:2px}
+.tag.pos{background:rgba(61,220,132,.16);color:#3ddc84;border:1px solid rgba(61,220,132,.45)}
+.tag.neg{background:rgba(255,107,94,.14);color:#ff6b5e;border:1px solid rgba(255,107,94,.45)}
+.tag.neu{background:rgba(255,179,71,.14);color:#ffb347;border:1px solid rgba(255,179,71,.45)}
+.rsiRow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rsiBar{height:7px;border-radius:99px;background:rgba(255,255,255,.09);margin-top:7px;overflow:hidden}
+.rsiBar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ff3d00,#ffb347,#3ddc84)}
+.na{color:#a99578;font-size:13px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div id="bp-gate" style="position:fixed;inset:0;z-index:999;background:#050505;display:grid;place-items:center;padding:20px"><div style="text-align:center;max-width:340px;width:100%"><img src="assets/logo.jpg" style="width:84px;height:84px;border-radius:50%;box-shadow:0 0 30px rgba(255,120,0,.5)"><h2 style="color:#fff;margin:18px 0 6px;font-family:system-ui">Bullopedia</h2><p style="color:#aaa;font-family:system-ui;margin-bottom:18px">Volume Screener — password daalo</p><input id="bp-pass" type="password" placeholder="Password" style="width:100%;padding:14px;border-radius:12px;border:1px solid #444;background:#111;color:#fff;font-size:16px"><button id="bp-btn" style="width:100%;margin-top:12px;padding:14px;border:0;border-radius:12px;background:#ff7a00;color:#fff;font-weight:700;font-size:16px">Open</button><p id="bp-err" style="color:#ff6666;font-family:system-ui;margin-top:10px"></p></div></div><script>const H="13dea60f2226920b1493c423662d993841d0fee701665d2fd1e0624f8e17e996";async function chk(){const v=document.getElementById("bp-pass").value;const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));const x=[...new Uint8Array(b)].map(e=>e.toString(16).padStart(2,"0")).join("");if(x===H){sessionStorage.setItem("bp-ok","1");document.getElementById("bp-gate").remove()}else document.getElementById("bp-err").textContent="Galat password"}document.getElementById("bp-btn").onclick=chk;document.getElementById("bp-pass").onkeydown=e=>{if(e.key==="Enter")chk()};if(sessionStorage.getItem("bp-ok"))document.getElementById("bp-gate").remove();</script>
 <div class="ambient"></div><div id="glow"></div><div id="ring"><img src="assets/logo.jpg" alt=""></div>
@@ -86,6 +110,49 @@ Data: NSE official bhavcopy · Updated after market close on trading days.</foot
 let DATA=null,cur='20d';
 const $=id=>document.getElementById(id);
 const fmt=n=>n==null?'—':Number(n).toLocaleString('en-IN');
+
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function holdHtml(label,h){
+ if(!h)return `<div class="hold"><span style="color:#bfae93;font-size:11px;text-transform:uppercase;letter-spacing:.8px">${label}</span><br><span class="na">N/A</span></div>`;
+ const cls=h.change>0.005?'up':(h.change<-0.005?'down':'flat');
+ const arrow=h.change>0.005?'▲ Increased':(h.change<-0.005?'▼ Decreased':'● No change');
+ return `<div class="hold"><span style="color:#bfae93;font-size:11px;text-transform:uppercase;letter-spacing:.8px">${label} holding</span><br>
+ <b>${h.latest}%</b> <span style="color:#cbb99f">(${esc(h.latest_q)})</span><br>
+ <span style="color:#cbb99f">was ${h.prev}% (${esc(h.prev_q)})</span><br>
+ <span class="${cls}">${arrow} ${h.change>0?'+':''}${h.change}%</span></div>`;
+}
+function rsiHtml(label,v,reading){
+ if(v==null)return `<div class="hold"><span style="color:#bfae93;font-size:11px;text-transform:uppercase;letter-spacing:.8px">${label}</span><br><span class="na">N/A</span></div>`;
+ const cls=reading==='Strong'?'up':(reading==='Weak'?'down':'flat');
+ return `<div class="hold"><span style="color:#bfae93;font-size:11px;text-transform:uppercase;letter-spacing:.8px">${label}</span><br>
+ <b>${v}</b> <span class="${cls}">${reading}</span>
+ <div class="rsiBar"><i style="width:${Math.max(2,Math.min(100,v))}%"></i></div></div>`;
+}
+function infoHtml(r){
+ const info=(DATA.info||{})[r.symbol];
+ if(!info)return `<button class="infoBtn" type="button"><img src="assets/logo.jpg" alt="">Additional Important Information <span class="chev">▾</span></button>
+ <div class="infoBox"><div class="infoInner"><span class="na">Information abhi available nahi hai — N/A.</span></div></div>`;
+ const c=info.catalyst;
+ const tagCls=c?(c.tag==='Positive'?'pos':(c.tag==='Negative'?'neg':'neu')):'';
+ const catHtml=c?`<div class="cat"><b>${esc(c.headline)}</b><span class="tag ${tagCls}">${esc(c.tag)}</span>
+   ${c.summary?`<div style="color:#d8c6a8;margin-top:6px">${esc(c.summary)}</div>`:''}
+   <div class="meta">${esc(c.date)} · ${esc(c.source)}</div></div>`
+  :`<span class="na">Recent main catalyst news nahi mili — N/A. Koi fresh driver confirm nahi hai.</span>`;
+ const sr=info.sector_rsi;
+ return `<button class="infoBtn" type="button"><img src="assets/logo.jpg" alt="">Additional Important Information <span class="chev">▾</span></button>
+ <div class="infoBox"><div class="infoInner">
+ <h4>FII / DII Position — Quarterly Shareholding</h4>
+ <div class="fiidii">${holdHtml('FII',info.fii)}${holdHtml('DII',info.dii)}</div>
+ <h4>Main Catalyst</h4>${catHtml}
+ <h4>Sector / Industry</h4>
+ <div class="cat">${info.sector?`<b>${esc(info.sector)}</b>${info.industry?' · '+esc(info.industry):''}`:'<span class="na">N/A</span>'}</div>
+ <h4>Sector RSI${sr?' — '+esc(sr.index):''}</h4>
+ ${sr?`<div class="rsiRow">${rsiHtml('Monthly RSI',sr.monthly_rsi,sr.monthly_reading)}${rsiHtml('Daily RSI',sr.daily_rsi,sr.daily_reading)}</div>
+ <div class="meta" style="color:#bfae93;font-size:12px;margin-top:8px">RSI 60 ke upar Strong, 40 ke neeche Weak, beech me Neutral.</div>`
+ :'<span class="na">Sector index RSI available nahi — N/A.</span>'}
+ </div></div>`;
+}
+
 function card(r,i){
  const qib=r.qib_x!=null?`<span class="badge ${r.qib_x>50?'qib':''}">QIB ${r.qib_x}x</span>`:(r.category==='IPO'?`<span class="badge">QIB N/A</span>`:'');
  const pct=Math.max(4,Math.min(100,r.vol_vs_avg_pct??50));
@@ -104,7 +171,8 @@ function card(r,i){
  ${r.trading_days?`<div><span>Trading days</span>${r.trading_days}</div><div><span>Prev lowest vol</span>${fmt(r.prev_lowest_volume)} · ${r.prev_lowest_date}</div>`:''}
  </div>
  <div class="bar"><i style="width:${pct}%"></i></div>
- <div class="barlab">Volume = ${r.vol_vs_avg_pct}% of average — jitna kam, utna dry</div></article>`;
+ <div class="barlab">Volume = ${r.vol_vs_avg_pct}% of average — jitna kam, utna dry</div>
+ ${infoHtml(r)}</article>`;
 }
 function filtered(list){
  const q=$('q').value.trim().toUpperCase(),c=$('cat').value,s=$('sort').value;
@@ -128,6 +196,13 @@ function render(){
    el.style.setProperty('--my',((e.clientY-b.top)/b.height*100)+'%');
    el.style.transform=`perspective(900px) rotateX(${((e.clientY-b.top)/b.height-.5)*-5}deg) rotateY(${((e.clientX-b.left)/b.width-.5)*5}deg) translateY(-3px)`;});
   el.addEventListener('pointerleave',()=>el.style.transform='');
+ });
+ document.querySelectorAll('.infoBtn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+   const box=btn.nextElementSibling;
+   const open=btn.classList.toggle('open');
+   box.style.maxHeight=open?box.scrollHeight+'px':'0';
+  });
  });
 }
 fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;
