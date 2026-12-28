@@ -202,6 +202,13 @@ def main():
     out["screeners"]["ipo_history"] = {"label": "IPO History — Lowest Ever",
         "exact_count": len(ipo_exact), "near_miss_count": len(ipo_near),
         "exact": ipo_exact, "near_miss": ipo_near, "removed": ipo_removed}
+    # Additional Important Information enrichment (FII/DII, catalyst,
+    # sector/industry, sector RSI). Never blocks the screener update.
+    try:
+        import enrich
+        out = enrich.enrich(out)
+    except Exception as e:
+        print("enrichment skipped:", e)
     with open(os.path.join(ROOT, "data.json"), "w") as f:
         json.dump(out, f, indent=1)
     print(latest, {k: (v["exact_count"], v["near_miss_count"]) for k, v in out["screeners"].items()})
