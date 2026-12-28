@@ -7318,5 +7318,2230 @@
     "tag": "Positive"
    }
   }
+ },
+ "ADROITIND": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Adroit Industries (India)",
+    "sector": "Auto Components",
+    "industry": "Auto Components & Equipments",
+    "fii": {
+     "latest_q": "Oct 2026",
+     "latest": 16.44,
+     "prev_q": "Oct 2026",
+     "prev": 11.22,
+     "change": 5.22
+    },
+    "dii": {
+     "latest_q": "Oct 2026",
+     "latest": 16.44,
+     "prev_q": "Oct 2026",
+     "prev": 11.22,
+     "change": 5.22
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ADVENZYMES": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Advanced Enzyme Technologies",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "industry": "Biotechnology",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 7.56,
+     "prev_q": "Jun 2026",
+     "prev": 6.98,
+     "change": 0.58
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 25.95,
+     "prev_q": "Jun 2026",
+     "prev": 26.88,
+     "change": -0.93
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "AIMTRON": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Aimtron Electronics",
+    "sector": "Industrial Manufacturing",
+    "industry": "Industrial Products",
+    "fii": {
+     "latest_q": "May 2026",
+     "latest": 24.09,
+     "prev_q": "Nov 2026",
+     "prev": 25.42,
+     "change": -1.33
+    },
+    "dii": {
+     "latest_q": "May 2026",
+     "latest": 70.9,
+     "prev_q": "Nov 2026",
+     "prev": 71.36,
+     "change": -0.46
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "AMAGI": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Amagi Media Labs",
+    "sector": "IT - Services",
+    "industry": "IT Enabled Services",
+    "fii": {
+     "latest_q": "Jul 2026",
+     "latest": 37.01,
+     "prev_q": "Jul 2026",
+     "prev": 37.32,
+     "change": -0.31
+    },
+    "dii": {
+     "latest_q": "Jul 2026",
+     "latest": 8.4,
+     "prev_q": "Jul 2026",
+     "prev": 5.63,
+     "change": 2.77
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ANURAS": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Anupam Rasayan India",
+    "sector": "Chemicals & Petrochemicals",
+    "industry": "Specialty Chemicals",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 2.56,
+     "prev_q": "Jun 2026",
+     "prev": 2.51,
+     "change": 0.05
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 28.1,
+     "prev_q": "Jun 2026",
+     "prev": 26.96,
+     "change": 1.14
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "APOLLOHOSP": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Apollo Hospitals Enterprise",
+    "sector": "Healthcare Services",
+    "industry": "Hospital",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 19.55,
+     "prev_q": "Jun 2026",
+     "prev": 18.87,
+     "change": 0.68
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.23,
+     "prev_q": "Jun 2026",
+     "prev": 0.23,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Apollo Hospitals Enterprise Share Price",
+    "summary": "Check Apollo Hospitals Enterprise share price today on NSE and BSE. Track stock price, charts, 52-week range, market cap, financials, shareholding and dividend history.",
+    "date": "2026-12-24",
+    "source": "NDTV Profit",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704e9ca24a83af07c295e12c7033&url=https%3a%2f%2fwww.ndtvprofit.com%2fstocks%2fapollo-hospitals-enterprise-ltd-share-price-APOLLOHOSP&c=3806000754851001271&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "APOLLOTYRE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Apollo Tyres",
+    "sector": "Auto Components",
+    "industry": "Tyres & Rubber Products",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 21.99,
+     "prev_q": "Jun 2026",
+     "prev": 22.02,
+     "change": -0.03
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 1.57,
+     "prev_q": "Jun 2026",
+     "prev": 1.57,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "APPLCONTNR": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "APPL Containers",
+    "sector": "Industrial Manufacturing",
+    "industry": "Industrial Products",
+    "fii": {
+     "latest_q": "Dec 2026",
+     "latest": 15.15,
+     "prev_q": "Dec 2026",
+     "prev": 12.39,
+     "change": 2.76
+    },
+    "dii": {
+     "latest_q": "Dec 2026",
+     "latest": 15.15,
+     "prev_q": "Dec 2026",
+     "prev": 12.39,
+     "change": 2.76
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Four IPOs list today: Carlsberg India jumps 20%, Ujin Pharma and APPL Containers gain, Hotel Polo falls 10%",
+    "summary": "Carlsberg shares open at \u20b9510 on BSE after 64.76 times subscription; Hotel Polo Towers opens nearly 10% below issue price ...",
+    "date": "2026-12-24",
+    "source": "The Hindu BusinessLine",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704e385a434f8bbb7fe4e7ae8cbb&url=https%3a%2f%2fwww.thehindubusinessline.com%2fmarkets%2fstock-markets%2ffour-ipos-list-today-carlsberg-india-jumps-20-ujin-pharma-and-appl-containers-gain-hotel-polo-falls-10%2farticle71851515.ece&c=8963199996243816182&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "ARFIN": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Arfin India",
+    "sector": "Non - Ferrous Metals",
+    "industry": "Aluminium",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.08,
+     "prev_q": "Jun 2026",
+     "prev": 0.08,
+     "change": 0.0
+    },
+    "dii": null
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ARHAM": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Arham Technologies",
+    "sector": "Consumer Durables",
+    "industry": "Consumer Electronics",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.0,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.0
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 26.95,
+     "prev_q": "Jun 2026",
+     "prev": 26.95,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ASKAUTOLTD": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "ASK Automotive",
+    "sector": "Auto Components",
+    "industry": "Auto Components & Equipments",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 4.02,
+     "prev_q": "Jun 2026",
+     "prev": 3.83,
+     "change": 0.19
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 6.51,
+     "prev_q": "Jun 2026",
+     "prev": 6.25,
+     "change": 0.26
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "BAFNAPH": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Bafna Pharmaceuticals",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "industry": "Pharmaceuticals",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 11.7,
+     "prev_q": "Jun 2026",
+     "prev": 11.57,
+     "change": 0.13
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 73.64,
+     "prev_q": "Jun 2026",
+     "prev": 73.64,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "BANKBEES": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Nippon India ETF Nifty Bank BeES",
+    "sector": null,
+    "industry": null,
+    "fii": null,
+    "dii": null
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "BEL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Bharat Electronics",
+    "sector": "Aerospace & Defense",
+    "industry": "Aerospace & Defense",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 22.63,
+     "prev_q": "Jun 2026",
+     "prev": 23.37,
+     "change": -0.74
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 8.66,
+     "prev_q": "Jun 2026",
+     "prev": 7.72,
+     "change": 0.94
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Bharat Electronics stock signs USD 73 million IoT deal with Hyperion",
+    "summary": "Bharat Electronics stock gains a USD 73 million US IoT contract. Five-year upgrades could add USD 365 million. The agreement creates a new commercial link between BEL's Bengaluru operations and ...",
+    "date": "2026-12-28",
+    "source": "Ad Hoc News",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704ea16046e7a3546a6746d78f16&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fcorporate-news%2fbharat-electronics-stock-signs-usd-73-million-iot-deal-with-hyperion%2f70704847&c=12191147102881056590&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "BELDING": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Belding India",
+    "sector": "Industrial Products",
+    "industry": "Aluminium, Copper & Zinc Products",
+    "fii": {
+     "latest_q": "Oct 2026",
+     "latest": 0.0,
+     "prev_q": "Sep 2026",
+     "prev": 0.0,
+     "change": 0.0
+    },
+    "dii": {
+     "latest_q": "Oct 2026",
+     "latest": 47.72,
+     "prev_q": "Sep 2026",
+     "prev": 47.72,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "BELRISE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Belrise Industries",
+    "sector": "Auto Components",
+    "industry": "Auto Components & Equipments",
+    "fii": {
+     "latest_q": "Nov 2026",
+     "latest": 15.32,
+     "prev_q": "Dec 2026",
+     "prev": 13.08,
+     "change": 2.24
+    },
+    "dii": {
+     "latest_q": "Nov 2026",
+     "latest": 61.14,
+     "prev_q": "Dec 2026",
+     "prev": 66.46,
+     "change": -5.32
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Belrise Industries shares jump 12% to over one-month high post-Q2 results; emerges top performer in Nifty 500",
+    "summary": "Shares of Belrise Industries jumped more than 12 percent to an over one-month high of Rs 241.50 in Monday\u2019s trading session. The stock was the top performer in the Nifty 500 after its consolidated net ...",
+    "date": "2026-11-15",
+    "source": "moneycontrol.com",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704ea2ae475c9898d54f9580ff8b&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fstocks%2fbelrise-industries-shares-jump-12-to-over-one-month-high-post-q2-results-emerges-top-performer-in-nifty-500-14081125.html&c=3365616420782697622&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "BOROLTD": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Borosil",
+    "sector": "Consumer Durables",
+    "industry": "Houseware",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 1.45,
+     "prev_q": "Jun 2026",
+     "prev": 1.39,
+     "change": 0.06
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 27.51,
+     "prev_q": "Jun 2026",
+     "prev": 27.65,
+     "change": -0.14
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Borosil shares skyrocket 16% after strong Q2 results | Is it time to book profits? Target price, stop loss here",
+    "summary": "Borosil share price skyrocketed 16% in Friday's trading session after Q2 results 2026. (AI image for representational purposes only)(AI generated image) Borosil share price skyrocketed 16% in Friday's ...",
+    "date": "2026-10-29",
+    "source": "Mint",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704e35e94899aad9983755fbdf6b&url=https%3a%2f%2fwww.livemint.com%2fmarket%2fstock-market-news%2fborosil-shares-skyrocket-16-after-strong-q2-results-is-it-time-to-book-profits-target-price-stop-loss-here-11793335910559.html&c=2690111499293994730&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "CARLINDIA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Carlsberg India",
+    "sector": "Beverages",
+    "industry": "Breweries & Distilleries",
+    "fii": {
+     "latest_q": "Dec 2026",
+     "latest": 7.5,
+     "prev_q": "Dec 2026",
+     "prev": 4.87,
+     "change": 2.63
+    },
+    "dii": {
+     "latest_q": "Dec 2026",
+     "latest": 7.5,
+     "prev_q": "Dec 2026",
+     "prev": 4.87,
+     "change": 2.63
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Carlsberg India shares jump 3%, extends rally above IPO price; will the stock say cheers to 2027?",
+    "summary": "Brokerages remain bullish: HDFC Securities has a Rs 600 target, Nirmal Bang Rs 573, and Elara Capital and Choice Institutional Equities Rs 560 each. The Rs 3,673 crore IPO was entirely an offer for ...",
+    "date": "2026-12-27",
+    "source": "The Economic Times on MSN",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704e78b64fa6a6fb46b208dbb0ce&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fcarlsberg-india-shares-jump-3-extends-rally-above-ipo-price-will-the-stock-say-cheers-to-2027%2far-AA2krSqd&c=11258371243518237166&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "CHOLAFIN": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Cholamandalam Investment & Finance Company",
+    "sector": "Finance",
+    "industry": "Non Banking Financial Company (NBFC)",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 17.05,
+     "prev_q": "Jun 2026",
+     "prev": 18.39,
+     "change": -1.34
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 6.61,
+     "prev_q": "Jun 2026",
+     "prev": 6.51,
+     "change": 0.1
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Cholamandalam Investment & Finance Company Share Price",
+    "summary": "Check Cholamandalam Investment & Finance Company share price today on NSE and BSE. Track stock price, charts, 52-week range, market cap, financials, shareholding and dividend history.",
+    "date": "2026-12-24",
+    "source": "NDTV Profit",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704e8eb745ebb899ed423e8640ab&url=https%3a%2f%2fwww.ndtvprofit.com%2fstocks%2fchola-finance-share-price-CHOLAFIN&c=11402723191178391225&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "CIPLA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Cipla",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "industry": "Pharmaceuticals",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 24.15,
+     "prev_q": "Jun 2026",
+     "prev": 24.05,
+     "change": 0.1
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.21,
+     "prev_q": "Jun 2026",
+     "prev": 0.21,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Cipla Q2 profit declines 35%, revenue at Rs 7,368.15 crore",
+    "summary": "Cipla\u2019s profit declined 35% year-on-year (YoY) to Rs 877.54 crore in Q2FY27, from Rs 1,351.17 crore reported in Q2FY26. Cipla\u2019s revenue from products stood at Rs 7,368.15 crore, down 1.06% from Rs ...",
+    "date": "2026-10-27",
+    "source": "The Financial Express",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704ef802462195e1fb2426492a7b&url=https%3a%2f%2fwww.financialexpress.com%2fbusiness%2findustry-cipla-q2-profit-declines-35-revenue-at-rs-7368-15-crore-4370341%2f&c=5906821625698756920&mkt=en-us",
+    "tag": "Negative"
+   }
+  }
+ },
+ "COFORGE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Coforge",
+    "sector": "IT - Software",
+    "industry": "Computers - Software & Consulting",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 54.29,
+     "prev_q": "Jun 2026",
+     "prev": 55.02,
+     "change": -0.73
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 10.69,
+     "prev_q": "Jun 2026",
+     "prev": 10.95,
+     "change": -0.26
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Coforge shares fall 6% to one-month low on Advent stake sale news; PE firm denies imminent block deal \u2013 Bernstein bullish",
+    "summary": "Despite the near-term pressure from the anticipated stake sale, global brokerage Bernstein has initiated coverage on Coforge, assigning a \u2018Buy\u2019 rating and setting a target price of Rs 2,750.",
+    "date": "2026-11-26",
+    "source": "Moneycontrol",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704e5ff945bcbf237e2a29616b73&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fmarkets%2fcoforge-shares-fall-6-to-one-month-low-on-advent-stake-sale-news-pe-firm-denies-imminent-block-deal-bernstein-bullish-14089736.html&c=6655644399191504718&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "COHANCE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Cohance Lifesciences",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "industry": "Pharmaceuticals",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 17.24,
+     "prev_q": "Jun 2026",
+     "prev": 15.94,
+     "change": 1.3
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.01,
+     "prev_q": "Jun 2026",
+     "prev": 0.01,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "USFDA classifies Cohance Lifesciences Ltd's Jaggaiahpet API facility as OAI",
+    "summary": "The USFDA has issued a communication in respect of Cohance Lifesciences Ltd's API manufacturing facility at Jaggaiahpet determining the inspection classification as \u201cOfficial Action Indicated\u201d.",
+    "date": "2026-12-18",
+    "source": "EquityBulls",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704e57d742fcb347028981cf52ce&url=https%3a%2f%2fwww.equitybulls.com%2fnews%2f380901%2fusfda-classifies-cohance-lifesciences-ltd-s-jaggaiahpet-api&c=2025946007052719740&mkt=en-us",
+    "tag": "Neutral"
+   }
+  }
+ },
+ "CONSUMBEES": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Nippon India ETF Nifty India Consumption",
+    "sector": null,
+    "industry": null,
+    "fii": null,
+    "dii": null
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "CRAFTSMAN": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Craftsman Automation",
+    "sector": "Auto Components",
+    "industry": "Auto Components & Equipments",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 16.0,
+     "prev_q": "Jun 2026",
+     "prev": 17.23,
+     "change": -1.23
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 16.45,
+     "prev_q": "Jun 2026",
+     "prev": 15.26,
+     "change": 1.19
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "DIAMONDYD": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Prataap Snacks",
+    "sector": "Food Products",
+    "industry": "Packaged Foods",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 10.63,
+     "prev_q": "Jun 2026",
+     "prev": 11.11,
+     "change": -0.48
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 19.76,
+     "prev_q": "Jun 2026",
+     "prev": 19.18,
+     "change": 0.58
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "DLF": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "DLF",
+    "sector": "Realty",
+    "industry": "Residential, Commercial Projects",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 4.77,
+     "prev_q": "Jun 2026",
+     "prev": 5.47,
+     "change": -0.7
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.0,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "DLF stock: Board approves share buyback proposal",
+    "summary": "DLF stock is in focus after the board approved a share buyback proposal. The plan covers up to 2.2 crore shares at no more than INR 600 each. The board approved the proposed repurchase at its meeting ...",
+    "date": "2026-12-21",
+    "source": "Ad Hoc News",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704fa422491284e799a53960b50f&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fnebenwerte%2fdlf-stock-board-approves-share-buyback-proposal%2f70693929&c=14135192469976769699&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "ECOLINE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Ecoline Exim",
+    "sector": "Industrial Products",
+    "industry": "Packaging",
+    "fii": {
+     "latest_q": "Nov 2025",
+     "latest": 8.44,
+     "prev_q": "Nov 2025",
+     "prev": 0.61,
+     "change": 7.83
+    },
+    "dii": {
+     "latest_q": "Nov 2025",
+     "latest": 19.18,
+     "prev_q": "Nov 2025",
+     "prev": 15.68,
+     "change": 3.5
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "EIMCOELECO": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Eimco Elecon (India)",
+    "sector": "Industrial Manufacturing",
+    "industry": "Industrial Products",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.0,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.0
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 25.74,
+     "prev_q": "Jun 2026",
+     "prev": 25.95,
+     "change": -0.21
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "EMAPARTNER": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "EMA Partners India",
+    "sector": "Commercial Services & Supplies",
+    "industry": "Diversified Commercial Services",
+    "fii": {
+     "latest_q": "Aug 2026",
+     "latest": 21.94,
+     "prev_q": "Aug 2026",
+     "prev": 21.75,
+     "change": 0.19
+    },
+    "dii": {
+     "latest_q": "Aug 2026",
+     "latest": 1.9,
+     "prev_q": "Aug 2026",
+     "prev": 65.76,
+     "change": -63.86
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ENRIN": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Siemens Energy India",
+    "sector": "Electrical Equipment",
+    "industry": "Heavy Electrical Equipment",
+    "fii": {
+     "latest_q": "May 2026",
+     "latest": 10.79,
+     "prev_q": "Aug 2026",
+     "prev": 11.07,
+     "change": -0.28
+    },
+    "dii": {
+     "latest_q": "May 2026",
+     "latest": 75.0,
+     "prev_q": "Aug 2026",
+     "prev": 75.0,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Siemens Energy India Stock Jumps Over 9% After Q4 Profit Zooms 81%",
+    "summary": "Shares of Siemens Energy India Ltd. jumped as high as 9.23% on Thursday after the company posted strong fourth quarter result for calendar year 2026 a day prior. The stock touched a high of Rs 3241 on ...",
+    "date": "2026-11-25",
+    "source": "ndtvprofit",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f8d954213a4041f6c2433650e&url=https%3a%2f%2fwww.ndtvprofit.com%2fmarkets%2fsiemens-energy-india-share-price-today-stock-jumps-after-q4-profit-zooms-over-81-percent-12378681&c=388359986188173868&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "FORTIS": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Fortis Healthcare",
+    "sector": "Healthcare Services",
+    "industry": "Hospital",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 31.14,
+     "prev_q": "Jun 2026",
+     "prev": 29.42,
+     "change": 1.72
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 14.44,
+     "prev_q": "Jun 2026",
+     "prev": 15.71,
+     "change": -1.27
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Fortis Healthcare shares rise 3% after Gleneagles acquisition; global brokerages bullish on deal",
+    "summary": "Global brokerages remained positive on the development, with Jefferies and Citi maintaining a 'Buy' rating, while JPMorgan retained its 'Overweight' rating on the stock.",
+    "date": "2026-12-07",
+    "source": "Moneycontrol",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704fb10d470fa05ea17889eca291&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fmarkets%2ffortis-healthcare-shares-rise-3-after-gleneagles-acquisition-global-brokerages-bullish-on-deal-14098435.html&c=4347602672215702559&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "GESHIP": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Great Eastern Shipping Company",
+    "sector": "Transport Services",
+    "industry": "Shipping",
+    "fii": {
+     "latest_q": "Nov 2026",
+     "latest": 17.36,
+     "prev_q": "Sep 2026",
+     "prev": 16.6,
+     "change": 0.76
+    },
+    "dii": {
+     "latest_q": "Nov 2026",
+     "latest": 28.05,
+     "prev_q": "Sep 2026",
+     "prev": 25.91,
+     "change": 2.14
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "GLAND": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Gland Pharma",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "industry": "Pharmaceuticals",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 25.23,
+     "prev_q": "Jun 2026",
+     "prev": 24.17,
+     "change": 1.06
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.0,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Gland Pharma stock gets USFDA clearance for Visakhapatnam facility",
+    "summary": "Gland Pharma stock gains a regulatory boost after the USFDA closed its Visakhapatnam inspection with a No Action Indicated classification. The outcome covers sterile oncology and API facilities. The ...",
+    "date": "2026-11-24",
+    "source": "ad-hoc-news",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f9b8942a094a6827499a768fa&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fnebenwerte%2fgland-pharma-stock-gets-usfda-clearance-for-visakhapatnam-facility%2f70551077&c=14495869645674972857&mkt=en-us",
+    "tag": "Neutral"
+   }
+  }
+ },
+ "GROWWRLTY": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Groww Nifty Realty ETF",
+    "sector": null,
+    "industry": null,
+    "fii": null,
+    "dii": null
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "GSPCROP": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "GSP Crop Science",
+    "sector": "Fertilizers & Agrochemicals",
+    "industry": "Pesticides & Agrochemicals",
+    "fii": {
+     "latest_q": "Nov 2026",
+     "latest": 2.96,
+     "prev_q": "Nov 2026",
+     "prev": 9.55,
+     "change": -6.59
+    },
+    "dii": {
+     "latest_q": "Nov 2026",
+     "latest": 18.74,
+     "prev_q": "Nov 2026",
+     "prev": 13.78,
+     "change": 4.96
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "GUJVICTORY": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Gujarat Victory Forgings",
+    "sector": "Industrial Products",
+    "industry": "Aluminium, Copper & Zinc Products",
+    "fii": {
+     "latest_q": "Dec 2026",
+     "latest": 4.64,
+     "prev_q": "Dec 2026",
+     "prev": 6.84,
+     "change": -2.2
+    },
+    "dii": {
+     "latest_q": "Dec 2026",
+     "latest": 1.03,
+     "prev_q": "Dec 2026",
+     "prev": 4.64,
+     "change": -3.61
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Gujarat Victory Forgings Opens Flat At \u20b9152 On NSE, Strong Trading Volumes Fuel Early Gains",
+    "summary": "Gujarat Victory Forgings listed flat at \u20b9152 on the NSE and at a 0.6% discount on the BSE, with shares gaining marginally after its IPO received 2.98 times subscription from investors.",
+    "date": "2026-12-13",
+    "source": "Free Press Journal",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f13e6429e9f115160a2feaf95&url=https%3a%2f%2fwww.freepressjournal.in%2fbusiness%2fgujarat-victory-forgings-opens-flat-at-152-on-nse-strong-trading-volumes-fuel-early-gains&c=5494798716706653969&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "HAL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Hindustan Aeronautics",
+    "sector": "Aerospace & Defense",
+    "industry": "Aerospace & Defense",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 9.58,
+     "prev_q": "Jun 2026",
+     "prev": 9.13,
+     "change": 0.45
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.0,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Hindustan Aeronautics stock: HAL signs INR 650 crore defence deal",
+    "summary": "Hindustan Aeronautics has secured a defence programme covering the procurement, installation and integration of upgraded electro-optical infrared systems on 32 Indian Coast Guard Dornier aircraft.",
+    "date": "2026-12-17",
+    "source": "Ad Hoc News",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704fde2b4705a1a9ef586b99d170&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fnebenwerte%2fhindustan-aeronautics-stock-hal-signs-inr-650-crore-defence-deal%2f70684271&c=17325831460703385714&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "HALDYNGL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Haldyn Glass",
+    "sector": "Industrial Products",
+    "industry": "Packaging",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 1.51,
+     "prev_q": "Jun 2026",
+     "prev": 1.17,
+     "change": 0.34
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 40.36,
+     "prev_q": "Jun 2026",
+     "prev": 40.69,
+     "change": -0.33
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "HAWKINCOOK": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Hawkins Cookers",
+    "sector": "Consumer Durables",
+    "industry": "Houseware",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 17.63,
+     "prev_q": "Jun 2026",
+     "prev": 17.53,
+     "change": 0.1
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.0,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "HCG": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Healthcare Global Enterprises",
+    "sector": "Healthcare Services",
+    "industry": "Hospital",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 8.52,
+     "prev_q": "Jun 2026",
+     "prev": 8.46,
+     "change": 0.06
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 13.45,
+     "prev_q": "Jun 2026",
+     "prev": 13.89,
+     "change": -0.44
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Healthcare Global Enterprises Share Price",
+    "summary": "What's Healthcare Global Enterprises Ltd share price today. Get Healthcare Global Enterprises Ltd latest news on BSE/NSE stock price live updates, Healthcare Global Enterprises Ltd financial results ...",
+    "date": "2026-12-24",
+    "source": "Business Standard",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704fb9824cfdaa1b68db99f48fe9&url=https%3a%2f%2fwww.business-standard.com%2fmarkets%2fhealthcare-global-enterprises-ltd-share-price-42523.html&c=1846025098648548014&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "HDFCNIFTY": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "HDFC Nifty 50 ETF",
+    "sector": null,
+    "industry": null,
+    "fii": null,
+    "dii": null
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "HEROMOTORS": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Hero Motors",
+    "sector": "Auto Components",
+    "industry": "Auto Components & Equipments",
+    "fii": {
+     "latest_q": "Oct 2026",
+     "latest": 28.09,
+     "prev_q": "Nov 2026",
+     "prev": 9.82,
+     "change": 18.27
+    },
+    "dii": {
+     "latest_q": "Oct 2026",
+     "latest": 28.09,
+     "prev_q": "Nov 2026",
+     "prev": 9.82,
+     "change": 18.27
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Hero Motors share price: Stock hits record high, jumps 22% in 2 days; gains 99% over IPO price",
+    "summary": "Hero Motors shares hit a record high, rallying nearly 99% above the IPO price amid growing focus on its EV powertrain business. Shares of Hero Motors surged as much as 10 per cent to hit a record high ...",
+    "date": "2026-10-01",
+    "source": "Zee Business",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f09f14ea0be8fce9992f89746&url=https%3a%2f%2fwww.zeebiz.com%2fmarket-news%2fnews-hero-motors-share-price-stock-hits-record-high-jumps-22-in-2-days-gains-99-over-ipo-price-403182&c=8257652956109975133&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "HINDOILEXP": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Hindustan Oil Exploration Company",
+    "sector": "Oil",
+    "industry": "Oil Exploration & Production",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.66,
+     "prev_q": "Jun 2026",
+     "prev": 0.61,
+     "change": 0.05
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 98.01,
+     "prev_q": "Jun 2026",
+     "prev": 98.14,
+     "change": -0.13
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "HLEGLAS": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "HMAAGRO": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "HMA Agro Industries",
+    "sector": "Food Products",
+    "industry": "Meat Products including Poultry",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.02,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.02
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 10.48,
+     "prev_q": "Jun 2026",
+     "prev": 8.98,
+     "change": 1.5
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "HMA Agro Industries Confirms SEBI Compliance on Dematerialization for Q2 FY2026",
+    "summary": "HMA Agro Industries Limited ( (IN:HMAAGRO)) has provided an announcement. HMA Agro Industries Limited has reported that it continues to comply with SEBI (Depositories and Participants) Regulations, ...",
+    "date": "2026-10-11",
+    "source": "The Globe and Mail",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704fdccb45409b68c37a0ef1da65&url=https%3a%2f%2fwww.theglobeandmail.com%2finvesting%2fmarkets%2fmarkets-news%2fTipranks%2f6012313%2fhma-agro-industries-confirms-sebi-compliance-on-dematerialization-for-q2-fy2026%2f&c=16941436751182762847&mkt=en-us",
+    "tag": "Neutral"
+   }
+  }
+ },
+ "HOTELPOLO": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Hotel Polo Towers",
+    "sector": "Leisure Services",
+    "industry": "Hotels & Resorts",
+    "fii": null,
+    "dii": null
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Hotel Polo Towers Shares Decline Over 10% on Market Debut",
+    "summary": "Hotel Polo Towers shares saw a tepid market debut, declining over 10% from their Rs 268 issue price. The Rs 418-crore IPO listed at a discount.",
+    "date": "2026-12-24",
+    "source": "Rediff Money",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f1005482ca86a0fcbd01712ad&url=https%3a%2f%2fmoney.rediff.com%2fnews%2fmarket%2fhotel-polo-towers-shares-decline-over-10-on-market-debut%2f60712820261224&c=12932309355377547886&mkt=en-us",
+    "tag": "Negative"
+   }
+  }
+ },
+ "HTMEDIA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "H T Media",
+    "sector": "Media",
+    "industry": "Print Media",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.05,
+     "prev_q": "Jun 2026",
+     "prev": 0.05,
+     "change": 0.0
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 29.72,
+     "prev_q": "Jun 2026",
+     "prev": 29.56,
+     "change": 0.16
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "INFLUX": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "INVPRECQ": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "JSWHL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "JSWSTEEL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "JUBLPHARMA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "KABRAEXTRU": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Kabra Extrusion Technik",
+    "sector": "Industrial Manufacturing",
+    "industry": "Industrial Products",
+    "fii": {
+     "latest_q": "Oct 2026",
+     "latest": 0.01,
+     "prev_q": "Sep 2026",
+     "prev": 0.01,
+     "change": 0.0
+    },
+    "dii": {
+     "latest_q": "Oct 2026",
+     "latest": 36.33,
+     "prev_q": "Sep 2026",
+     "prev": 36.08,
+     "change": 0.25
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "KHADIM": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "KNAGRI": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "LALBABA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Lalbaba Engineering",
+    "sector": "Industrial Products",
+    "industry": "Other Industrial Products",
+    "fii": {
+     "latest_q": "Dec 2025",
+     "latest": 9.81,
+     "prev_q": "Dec 2026",
+     "prev": 10.91,
+     "change": -1.1
+    },
+    "dii": {
+     "latest_q": "Dec 2025",
+     "latest": 9.81,
+     "prev_q": "Dec 2026",
+     "prev": 10.91,
+     "change": -1.1
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "IPO listings today: Lalbaba Engineering vs Social Worth Technologies - gains, discount vs share price band; what's next?",
+    "summary": "Lalbaba Engineering debuted on the exchanges at roughly 26% above its IPO price, while Social Worth Technologies listed at a discount. Both stocks later traded above their issue prices. Analyst Mahesh ...",
+    "date": "2026-12-17",
+    "source": "Mint on MSN",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f7bdd494b8e249cd4950d69e6&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fipo-listings-today-lalbaba-engineering-vs-social-worth-technologies-gains-discount-vs-share-price-band-whats-next%2far-AA2jLWcl&c=17745090965909174268&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "LAMOSAIC": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "LINCOLN": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "LIQGRWBEES": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "LMW": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "LODHA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "MENONBE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "METALIC": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "MILEGEARS": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "MINDACORP": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "MONOMARK": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Monomark Engineering India",
+    "sector": "Commercial Services & Supplies",
+    "industry": "Diversified Commercial Services",
+    "fii": {
+     "latest_q": "Dec 2025",
+     "latest": 20.92,
+     "prev_q": "Dec 2026",
+     "prev": 9.7,
+     "change": 11.22
+    },
+    "dii": {
+     "latest_q": "Dec 2025",
+     "latest": 20.92,
+     "prev_q": "Dec 2026",
+     "prev": 9.7,
+     "change": 11.22
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Monomark Engineering Stock Soars 30% on Market Debut",
+    "summary": "Ltd saw its shares jump over 24% on its stock market debut. The Rs 175.5-crore IPO was subscribed 139.82 times.",
+    "date": "2026-12-09",
+    "source": "Rediff Money",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f676944bb8ad4973c190327c9&url=https%3a%2f%2fmoney.rediff.com%2fnews%2fmarket%2fmonomark-engineering-shares-jump-24-on-strong-market-debut%2f59652520261209&c=9997633061170834738&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "NAVINFLUOR": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "NHPC": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "OLIL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ORCHPHARMA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Orchid Pharma",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "industry": "Pharmaceuticals",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 17.73,
+     "prev_q": "Jun 2026",
+     "prev": 14.51,
+     "change": 3.22
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 10.47,
+     "prev_q": "Jun 2026",
+     "prev": 11.52,
+     "change": -1.05
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Orchid Pharma expands exblifep licensing deal with Arcera Life Sciences to six more markets",
+    "summary": "Exblifep is an intravenous antibacterial fixed-dose combination of cefepime and enmetazobactam. Acino will be responsible for registering, importing and commercialising the drug in the six new markets ...",
+    "date": "2026-12-18",
+    "source": "CNBCTV18",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f65f94127ab95407e7dd23857&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstocks%2forchid-pharma-share-price-expands-exblifep-licensing-deal-with-arcera-life-sciences-to-six-more-markets-20057223.htm&c=11764093232871856551&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "PANACHE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Panache Digilife",
+    "sector": "IT - Services",
+    "industry": "IT Enabled Services",
+    "fii": null,
+    "dii": null
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Panache Digilife Enters into Contract Manufacturing Agreement for Projectors with Indian Subsidiary of a Taiwan-Based Company",
+    "summary": "Panache Digilife Ltd has entered into a Contract Manufacturing Agreement for manufacturing of 50,000 units of Projectors over a period of 3 years with the Indian subsidiary of a Taiwan-based company.",
+    "date": "2026-12-24",
+    "source": "EquityBulls",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f92ee4a4d865001a7b7ba5b37&url=https%3a%2f%2fwww.equitybulls.com%2fnews%2f381209%2fpanache-digilife-enters-into-contract-manufacturing&c=1277471234901720162&mkt=en-us",
+    "tag": "Neutral"
+   }
+  }
+ },
+ "PARAS": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "PARASHLTH": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "PARIN": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "POONAWALLA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "POWERINDIA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "PRESTIGE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "PTCIL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "RBLBANK": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ROLLT": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Rollatainers",
+    "sector": "Industrial Products",
+    "industry": "Packaging",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.0,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 0.0
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 49.03,
+     "prev_q": "Jun 2026",
+     "prev": 49.04,
+     "change": -0.01
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "RPSGVENT": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "RPSG Ventures",
+    "sector": "Commercial Services & Supplies",
+    "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 2.0,
+     "prev_q": "Jun 2026",
+     "prev": 2.24,
+     "change": -0.24
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.01,
+     "prev_q": "Jun 2026",
+     "prev": 0.01,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "RTL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "RUNWALENTR": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "RUSTOMJEE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SAHANA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SAMBHV": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Sambhv Steel Tubes",
+    "sector": "Industrial Products",
+    "industry": "Iron & Steel Products",
+    "fii": {
+     "latest_q": "Nov 2026",
+     "latest": 3.56,
+     "prev_q": "Dec 2026",
+     "prev": 3.42,
+     "change": 0.14
+    },
+    "dii": {
+     "latest_q": "Nov 2026",
+     "latest": 0.0,
+     "prev_q": "Dec 2026",
+     "prev": 0.0,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Sambhv Steel Tubes to Raise Up to \u20b9500 Crore via QIP, Approves \u20b91,040 Crore Expansion Plan",
+    "summary": "Sambhv Steel Tubes Limited will raise funds not exceeding \u20b95,000.00 million, or \u20b9500 crore, through a qualified institutions placement and other permissible modes.",
+    "date": "2026-12-23",
+    "source": "EquityBulls",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32704f56d84cffafb6273f4e4cc5e7&url=https%3a%2f%2fwww.equitybulls.com%2fnews%2f381128%2fsambhv-steel-tubes-raise-up-500-crore-via&c=17401849066432545319&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "SANSERA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SETL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SHADOWFAX": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SKYGOLD": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SMSPHARMA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "SMS Pharmaceuticals",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "industry": "Pharmaceuticals",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 1.98,
+     "prev_q": "Jun 2026",
+     "prev": 0.0,
+     "change": 1.98
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 33.18,
+     "prev_q": "Jun 2026",
+     "prev": 35.1,
+     "change": -1.92
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SSRETAIL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SUDARSCHEM": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "SYNGENE": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "TANKUP": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "TCPLPACK": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "TCS": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "TEAMTECH": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "THOMASCOOK": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "TITAN": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Titan Company",
+    "sector": "Consumer Durables",
+    "industry": "Gems, Jewellery And Watches",
+    "fii": {
+     "latest_q": "Sep 2026",
+     "latest": 10.29,
+     "prev_q": "Jun 2026",
+     "prev": 10.25,
+     "change": 0.04
+    },
+    "dii": {
+     "latest_q": "Sep 2026",
+     "latest": 0.17,
+     "prev_q": "Jun 2026",
+     "prev": 0.17,
+     "change": 0.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "Bonus + Split + Dividends: Tata's Gems & Jewellery Stock Titan Beats Gold Price With 18% YTD Gains; Buy More?",
+    "summary": "This Tata Group-backed Titan Company has emerged as one of the top gainers on the Sensex so far in 2026. Not just that, Titan has also outperformed physical gold rates in 24-carat, 22-carat, and ...",
+    "date": "2026-12-22",
+    "source": "Goodreturns",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327050bd3148b8b7df9119f74ba792&url=https%3a%2f%2fwww.goodreturns.in%2fnews%2fbonus-split-dividends-tatas-gems-jewellery-stock-titan-beats-gold-price-with-18-ytd-gains-buy-more-1555737.html&c=17894339073559734182&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "UJINPHARMA": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "UNIVPHOTO": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "VENUSPIPES": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "VNL": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Vishal Nirmiti",
+    "sector": "Construction",
+    "industry": "Civil Construction",
+    "fii": {
+     "latest_q": "Nov 2026",
+     "latest": 50.29,
+     "prev_q": "Oct 2026",
+     "prev": 0.29,
+     "change": 50.0
+    },
+    "dii": {
+     "latest_q": "Nov 2026",
+     "latest": 50.29,
+     "prev_q": "Oct 2026",
+     "prev": 0.29,
+     "change": 50.0
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "headline": "New IPO listings today: Discount or premium and gains? Vishal Nirmiti vs Nityas Gems - Check worst and best",
+    "summary": "Nityas Gems & Jewellery shares made a positive debut on the stock exchanges on October 8, listing at a premium of around 9% over the IPO price on the BSE. The stock was later locked in a 5% upper ...",
+    "date": "2026-10-08",
+    "source": "Mint",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3270505709456f9ca9628448af2d8a&url=https%3a%2f%2fwww.livemint.com%2fmarket%2fnew-ipo-listings-today-discount-or-premium-and-gains-vishal-nirmiti-vs-nityas-gems-check-worst-and-best-11791442563650.html&c=4304408816466227388&mkt=en-us",
+    "tag": "Positive"
+   }
+  }
+ },
+ "YATHARTH": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": {
+    "name": "Yatharth Hospital & Trauma Care Services",
+    "sector": "Healthcare Services",
+    "industry": "Hospital",
+    "fii": {
+     "latest_q": "Dec 2026",
+     "latest": 9.4,
+     "prev_q": "Sep 2026",
+     "prev": 9.3,
+     "change": 0.1
+    },
+    "dii": {
+     "latest_q": "Dec 2026",
+     "latest": 19.16,
+     "prev_q": "Sep 2026",
+     "prev": 20.15,
+     "change": -0.99
+    }
+   }
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ZENTEC": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
+ },
+ "ZIMLAB": {
+  "screener_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  },
+  "news_entry": {
+   "fetched": "2026-12-28",
+   "data": null
+  }
  }
 }
