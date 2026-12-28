@@ -4,6 +4,8 @@ on:
     # Mon-Fri 19:15 IST = 13:45 UTC (after market close, bhavcopy ready)
     - cron: "45 13 * * 1-5"
   workflow_dispatch: {}
+  repository_dispatch:
+    types: [daily-update]
 permissions:
   contents: write
 jobs:
